@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="145" viewBox="0 0 960 145" role="img" aria-labelledby="title desc">
+<title id="title">Reina403 on GitHub</title>
+<desc id="desc">Reina403 has 1 public repository, 0 stars received and 0 followers. Joined November 2026.</desc>
+<defs><linearGradient id="background"><stop stop-color="#19151f"/><stop offset="1" stop-color="#282030"/></linearGradient></defs>
+<rect x=".6" y=".6" width="958.8" height="143.8" rx="15" fill="url(#background)" stroke="#4d4055" stroke-width="1.2"/>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#d3bddc">
+  <circle cx="38" cy="27" r="3" fill="#cfafea"/>
+  <text x="48" y="31" letter-spacing="1.1">GITHUB</text>
+  <text x="925" y="31" text-anchor="end">Joined Nov 2026</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="35.00" y="88" fill="#fff4ed" font-size="43.00" font-weight="600">1</text>
+  <text x="35.00" y="113" fill="#e3d5e6" font-size="17">Public repos</text>
+  <path d="M35.00 126h21" stroke="#cab0f1" stroke-width="2" stroke-linecap="round"/>
+<path d="M322.67 51v68" stroke="#473a50"/>
+<text x="331.67" y="88" fill="#fff4ed" font-size="43.00" font-weight="600">0</text>
+  <text x="331.67" y="113" fill="#e3d5e6" font-size="17">Stars received</text>
+  <path d="M331.67 126h21" stroke="#efb597" stroke-width="2" stroke-linecap="round"/>
+<path d="M619.33 51v68" stroke="#473a50"/>
+<text x="628.33" y="88" fill="#fff4ed" font-size="43.00" font-weight="600">0</text>
+  <text x="628.33" y="113" fill="#e3d5e6" font-size="17">Followers</text>
+  <path d="M628.33 126h21" stroke="#a8ced0" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

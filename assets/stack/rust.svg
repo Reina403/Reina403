@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="350" height="112" viewBox="0 0 350 112" role="img" aria-labelledby="title desc">
+<title id="title">Rust</title>
+<desc id="desc">Memory-safe parsers and command-line tools</desc>
+<style>
+
+@keyframes flow { to { stroke-dashoffset: -80; } }
+@keyframes indicator { 0%,100% {opacity:.45} 50% {opacity:1} }
+.flow { animation: flow 5s linear infinite; }
+.flow2 { animation: flow 6s linear infinite reverse; }
+.pulse { animation: indicator 4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) { .motion { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="card"><stop stop-color="#19161f"/><stop offset="1" stop-color="#221c2a"/></linearGradient>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#f3b89a" opacity=".21"/></pattern>
+</defs>
+<rect x=".6" y=".6" width="348.8" height="110.8" rx="13" fill="url(#card)" stroke="#4a3e54" stroke-width="1.2"/>
+<circle cx="289" cy="51" r="39" fill="url(#dots)"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" color="#f3b89a" transform="translate(251 12)"><g stroke="currentColor" stroke-width="1.5"><path d="m22 13 19 11v22L22 57 3 46V24Z M52 13l19 11v22L52 57 33 46V24Z"/><path d="m22 13 19 11 11-6 M22 57V35L3 24 M52 57V35l19-11" opacity=".55"/></g>
+<path class="flow motion" d="M3 46 22 57 41 46V24L22 13 3 24Z" stroke="currentColor" stroke-width="3" stroke-dasharray="6 74"/>
+<circle class="pulse motion" cx="41" cy="24" r="2.6" fill="currentColor"/></g>
+<text x="19" y="36" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="24.5" fill="#fff3ef">Rust</text>
+<text x="19" y="65" font-family="Arial,Helvetica,sans-serif" font-size="15.1" fill="#d8cfdc"><tspan x="19" dy="0">Memory-safe parsers</tspan><tspan x="19" dy="19">and command-line tools</tspan></text>
+<text x="292" y="93" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.6" letter-spacing=".6" fill="#f3b89a">.rs</text>
+</svg>
