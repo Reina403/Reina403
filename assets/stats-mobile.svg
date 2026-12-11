@@ -1,24 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="139" viewBox="0 0 440 139" role="img" aria-labelledby="title desc">
-<title id="title">Reina403 on GitHub</title>
-<desc id="desc">Reina403 has 1 public repository, 0 stars received and 0 followers. Joined November 2026.</desc>
-<defs><linearGradient id="background"><stop stop-color="#19151f"/><stop offset="1" stop-color="#282030"/></linearGradient></defs>
-<rect x=".6" y=".6" width="438.8" height="137.8" rx="15" fill="url(#background)" stroke="#4d4055" stroke-width="1.2"/>
-<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#d3bddc">
-  <circle cx="20" cy="27" r="3" fill="#cfafea"/>
-  <text x="30" y="31" letter-spacing="1.1">GITHUB</text>
-  <text x="423" y="31" text-anchor="end">Joined Nov 2026</text>
-</g>
-<g font-family="Arial,Helvetica,sans-serif">
-  <text x="17.00" y="88" fill="#fff4ed" font-size="34.00" font-weight="600">1</text>
-  <text x="17.00" y="113" fill="#e3d5e6" font-size="14">Public repos</text>
-  <path d="M17.00 126h21" stroke="#cab0f1" stroke-width="2" stroke-linecap="round"/>
-<path d="M143.33 51v68" stroke="#473a50"/>
-<text x="152.33" y="88" fill="#fff4ed" font-size="34.00" font-weight="600">0</text>
-  <text x="152.33" y="113" fill="#e3d5e6" font-size="14">Stars received</text>
-  <path d="M152.33 126h21" stroke="#efb597" stroke-width="2" stroke-linecap="round"/>
-<path d="M278.67 51v68" stroke="#473a50"/>
-<text x="287.67" y="88" fill="#fff4ed" font-size="34.00" font-weight="600">0</text>
-  <text x="287.67" y="113" fill="#e3d5e6" font-size="14">Followers</text>
-  <path d="M287.67 126h21" stroke="#a8ced0" stroke-width="2" stroke-linecap="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="291" viewBox="0 0 440 291" role="img" aria-labelledby="title description">
+<title id="title">GitHub activity over 28 days</title>
+<desc id="description">Reina403 recorded 4 contributions from Nov 14 to Dec 11, 2026. 1 public repository, 0 stars received and 0 followers. Joined November 2026.</desc>
+<style>
+@keyframes rise {from {transform:scaleY(.05)} to {transform:scaleY(1)}}
+.bar {transform-box:fill-box;transform-origin:center bottom;animation:rise .8s ease-out both}
+@media (prefers-reduced-motion:reduce) {.bar {animation:none}}
+</style>
+<rect width="440" height="291" fill="#f2ecdf"/>
+<text x="19" y="41" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="800" fill="#171716" text-anchor="start" font-style="italic">Activity</text>
+<path d="M137 32H296" stroke="#a99b89"/>
+<text x="421" y="36" font-family="Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#64594e" text-anchor="end">Joined Nov 2026</text>
+<text x="19" y="91" font-family="Arial,Helvetica,sans-serif" font-size="44" font-weight="750" fill="#171716" text-anchor="start">4</text>
+<text x="57.96" y="86" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#171716" text-anchor="start">contributions in 28 days</text>
+<path d="M43 118H418" stroke="#c6b9a9" stroke-dasharray="3 5"/>
+<path d="M43 191H418" stroke="#887b6b"/>
+<text x="35" y="122" font-family="Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#64594e" text-anchor="end">3</text>
+<text x="35" y="194" font-family="Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#64594e" text-anchor="end">0</text>
+<g><title>2026-11-14 · 0 contributions</title><circle cx="49.70" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-15 · 0 contributions</title><circle cx="63.09" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-16 · 0 contributions</title><circle cx="76.48" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-17 · 0 contributions</title><circle cx="89.88" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-18 · 0 contributions</title><circle cx="103.27" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-19 · 0 contributions</title><circle cx="116.66" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-20 · 0 contributions</title><circle cx="130.05" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-21 · 0 contributions</title><circle cx="143.45" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-22 · 1 contribution</title><rect class="bar" x="152.62" y="166.67" width="8.44" height="24.33" fill="#ae382c"/></g>
+<g><title>2026-11-23 · 0 contributions</title><circle cx="170.23" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-24 · 0 contributions</title><circle cx="183.62" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-25 · 0 contributions</title><circle cx="197.02" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-26 · 0 contributions</title><circle cx="210.41" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-27 · 0 contributions</title><circle cx="223.80" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-28 · 0 contributions</title><circle cx="237.20" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-29 · 0 contributions</title><circle cx="250.59" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-11-30 · 0 contributions</title><circle cx="263.98" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-01 · 0 contributions</title><circle cx="277.38" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-02 · 0 contributions</title><circle cx="290.77" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-03 · 0 contributions</title><circle cx="304.16" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-04 · 0 contributions</title><circle cx="317.55" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-05 · 0 contributions</title><circle cx="330.95" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-06 · 0 contributions</title><circle cx="344.34" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-07 · 0 contributions</title><circle cx="357.73" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-08 · 0 contributions</title><circle cx="371.12" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-09 · 0 contributions</title><circle cx="384.52" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-10 · 0 contributions</title><circle cx="397.91" cy="191" r="1.5" fill="#857765"/></g>
+<g><title>2026-12-11 · 3 contributions</title><rect class="bar" x="407.08" y="118.00" width="8.44" height="73.00" fill="#ae382c"/></g>
+<text x="43" y="213" font-family="Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#64594e" text-anchor="start">Nov 14</text>
+<text x="418" y="213" font-family="Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#64594e" text-anchor="end">Dec 11, 2026</text>
+<path d="M19 224H421" stroke="#b3a693"/>
+<text x="19" y="253" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#171716" text-anchor="start">1</text>
+<text x="19" y="272" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64594e" text-anchor="start">Public repos</text>
+<path d="M144.00 237v39" stroke="#c4b7a6"/>
+<text x="153" y="253" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#171716" text-anchor="start">0</text>
+<text x="153" y="272" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64594e" text-anchor="start">Stars received</text>
+<path d="M278.00 237v39" stroke="#c4b7a6"/>
+<text x="287" y="253" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#171716" text-anchor="start">0</text>
+<text x="287" y="272" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64594e" text-anchor="start">Followers</text>
 </svg>

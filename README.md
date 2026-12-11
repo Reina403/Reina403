@@ -1,32 +1,32 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/cover-mobile.svg">
-  <img src="./assets/cover.svg" width="100%" alt="Reina (@Reina403) · Backend systems and developer tools. My GitHub portrait in a moving orbital frame.">
+  <source media="(max-width: 700px)" srcset="./assets/cover-mobile.svg">
+  <img src="./assets/cover.svg" width="100%" alt="Reina403, backend developer. Chat bots, queues and command-line tools.">
 </picture>
 
-Give me a slow queue, a noisy log, or a command-line tool that needs one less flag. I like finding the small change that makes the whole thing easier to use.
+My kind of bug report is **“I clicked once. Why did the bot reply twice?”** I like following an event from the first API call to the last log line. The best part is finding the tiny detail that explains the whole thing.
 
-## My toolkit
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/workbench-mobile.svg">
+  <img src="./assets/workbench.svg" width="100%" alt="My workbench. Node.js for event-driven APIs and real-time bots. Python for log analysis and automation. Go for network services and concurrent workers. Rust for memory-safe parsers and command-line tools.">
+</picture>
 
-<p>
-  <img src="./assets/stack/nodejs.svg" width="350" alt="Node.js · Event-driven APIs and real-time bots">
-  <img src="./assets/stack/python.svg" width="350" alt="Python · Automation scripts and log analysis">
-  <img src="./assets/stack/go.svg" width="350" alt="Go · Concurrent workers and network services">
-  <img src="./assets/stack/rust.svg" width="350" alt="Rust · Memory-safe parsers and command-line tools">
-</p>
+<details>
+<summary><strong>From my notebook</strong> · One click, two replies</summary>
 
-## After hours
+A bot posts its reply, then the worker restarts before it can acknowledge the job. The queue delivers the same event again. Both deliveries make sense. The second reply is the surprise.
 
-- **The dark web and privacy.** Onion services got me curious about what a network can keep private and what a person can still give away.
-- **Exploit postmortems.** I like reading them backward, starting with the patch. Which assumption looked reasonable right up until it broke?
-- **Platform rules.** I’m fascinated by the gap between an API accepting a request and a platform allowing that use. Sometimes the most interesting line in the docs is in the terms of service.
+I’d log the **event ID** and **attempt number** together. Two attempts with the same ID would tell me where to look. If the messaging API supports idempotency keys, I’d reuse that event ID on both sends and test what happens when the acknowledgement goes missing.
 
-## On GitHub
+</details>
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/field-notes-mobile.svg">
+  <img src="./assets/field-notes.svg" width="100%" alt="Field notes on dark-web privacy, exploit postmortems, and platform rules. What can a timestamp reveal about an anonymous user? Which assumption did a security patch change? When does a valid API request cross a line in the terms of use?">
+</picture>
 
 <!-- profile-stats:start -->
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
-  <img src="./assets/stats.svg" width="100%" alt="Reina403 has 1 public repository, 0 stars received and 0 followers. Joined November 2026.">
+  <source media="(max-width: 700px)" srcset="./assets/stats-mobile.svg">
+  <img src="./assets/stats.svg" width="100%" alt="Reina403 recorded 4 contributions from Nov 14 to Dec 11, 2026. 1 public repository, 0 stars received and 0 followers. Joined November 2026.">
 </picture>
 <!-- profile-stats:end -->
-
-[Browse my repositories](https://github.com/Reina403?tab=repositories) · [Open the animated avatar](./assets/avatar.gif) · [How the stats work](./scripts/refresh_stats.py)
